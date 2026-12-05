@@ -144,6 +144,8 @@
   - [Some Assembly Required 1, 2, 3 & 4](PicoCTF/Some_Assembly_Required/README.md)
   - [Power Cookie](PicoCTF/Power_Cookie/README.md)
 - Reverse Engineering
+  - [Bit-O-Asm-1](PicoCTF/Bit-O-Asm-1/README.md)
+  - [Bit-O-Asm-2](PicoCTF/Bit-O-Asm-2/README.md)
   - [Flag Hunters](PicoCTF/Flag_Hunters/README.md)
   - [Hidden Cipher 1](PicoCTF/Hidden%20Cipher%201/README.md)
   - [Secure Password Database](PicoCTF/Secure_Password_Database/README.md)
