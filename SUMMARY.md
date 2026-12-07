@@ -17,6 +17,9 @@
     - [carbon_nonexide](2026/rstcon_CTF/carbon_nonexide/README.md)
     - [carry_the_tide](2026/rstcon_CTF/carry_the_tide/README.md)
     - [truck-kun](2026/rstcon_CTF/truck-kun/README.md)
+  - TUCTF
+    - [Salt Shed](2026/TUCTF/salt-shed/README.md)
+    - [Twenty-One Questions](2026/TUCTF/twenty-one-questions/README.md)
 - 2025
   - BITS CTF
     - [Baby PWN](2025/BITS_CTF/Baby-PWN/README.md)
