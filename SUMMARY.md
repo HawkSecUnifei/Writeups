@@ -18,6 +18,7 @@
     - [carry_the_tide](2026/rstcon_CTF/carry_the_tide/README.md)
     - [truck-kun](2026/rstcon_CTF/truck-kun/README.md)
   - TUCTF
+    - [Roast of the Month](2026/TUCTF/Roast%20of%20the%20Month/README.md)
     - [Salt Shed](2026/TUCTF/salt-shed/README.md)
     - [Twenty-One Questions](2026/TUCTF/twenty-one-questions/README.md)
 - 2025
