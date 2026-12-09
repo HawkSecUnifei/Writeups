@@ -111,6 +111,9 @@
   - [Vault-breaker](HackTheBox/Vault-breaker/README.md)
 - Reversing
   - [Behind the Scenes](HackTheBox/Behind-the-Scenes/README.md)
+  - [Exatlon](HackTheBox/Exatlon/README.md)
+  - [Industry Secret](HackTheBox/Industry-Secret/README.md)
+  - [Scrambled Payload](HackTheBox/Scrambled-Payload/README.md)
   - [Simple Encryptor](HackTheBox/Simple-Encryptor/README.md)
   - [SpookyPass](HackTheBox/SpookyPass/README.md)
 
